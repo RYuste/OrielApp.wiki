@@ -3,4 +3,4 @@
 ![](https://i.imgur.com/qlGpeHb.png)
 
 ## · Base de datos Local
-![](https://i.imgur.com/bkzHyhL.png)
+![](https://i.imgur.com/NNRgUwG.png)
