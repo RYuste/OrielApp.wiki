@@ -1,0 +1,1 @@
+Puedes leer el **Manual de Usuario** de OrielApp aquí: https://github.com/RYuste/OrielApp/blob/master/ManualUsuarioOrielApp2.pdf
